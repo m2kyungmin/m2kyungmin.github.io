@@ -225,3 +225,9 @@
 
 ## 2026-12-03
 - [주시] Apify · zuzka@apify.com | Reduced performance for scraping hashtagged content on Instagram (12/2) | Instagram 자체 사이트 변경으로 Instagram Hashtag/일반/API Scraper의 해시태그 결과 수·정렬·릴스 모드가 영향받음, Apify가 모니터링 중이며 사용자 조치 불필요 | -
+
+## 2026-12-04
+- 새 메일 없음
+
+## 2026-12-05
+- 새 메일 없음
