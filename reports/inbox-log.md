@@ -243,3 +243,6 @@
 
 ## 2026-12-09
 - 새 메일 없음
+
+## 2026-12-10
+- [정보] Apify · hello@apify.com | Apify AI is out of beta and Server Actors answer instantly (12/9) | 11월 업데이트 뉴스레터(Apify AI 베타 종료, Server Actors, Web Search 액터, Run by Apify 영상, Crawlee Rust 지원 등) | -
