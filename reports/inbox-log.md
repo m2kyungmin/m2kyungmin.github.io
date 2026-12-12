@@ -249,3 +249,6 @@
 
 ## 2026-12-11
 - [주시] Apify · mirella.dejonge@apify.com | You asked us to clean up Apify Store. We're starting. (12/10) | Apify Store 정책 변경 안내: 12/14부터 신규 액터 월간 게시 한도가 유료 이용자 수에 따라 가변적으로 적용(기존 게시물은 한도에 포함 안 됨), 유사 복제 액터는 비검색(unlisted) 처리 시작 예정 | 자신의 액터가 타 액터와 유사 복제로 보일 수 있는지 점검, Apify 콘솔에서 게시 한도 확인
+
+## 2026-12-12
+- 새 메일 없음
