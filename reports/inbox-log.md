@@ -270,3 +270,6 @@
 
 ## 2026-12-20
 - 새 메일 없음
+
+## 2026-12-21
+- [정보] sc-noreply@google.com | https://apify-scraper-tools.pages.dev/에서 Search Console 사용하기 (12/20) | 머니계산기(mintech.ai.kr)가 아닌 다른 사이트(apify-scraper-tools.pages.dev)의 신규 Search Console 등록 안내 메일, 사용법 안내용 | -
